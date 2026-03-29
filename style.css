@@ -1,0 +1,243 @@
+
+    
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box
+        
+    }
+
+    body {
+        background-color: #e0e0e0;
+    }
+
+    .h1b {/* ТОЧКА НОЛЬ */
+
+        font-family: 'Roboto Condensed';
+        font-style: normal;
+        font-size: 18px;
+        line-height: 17px;
+        display: flex;
+        align-items: center;
+        color: #052F6B;
+        padding-left: 15px;
+    }    
+
+
+    .h2b {
+        /* ПРОДУКТЫ */
+
+       
+
+        font-family: 'Roboto Condensed';
+        font-style: normal;
+        font-size: 18px;
+        line-height: 93.75%;
+        /* identical to box height, or 17px */
+        display: flex;
+        align-items: center;
+
+        /* Blue */
+        color: #052F6B;
+
+
+    }
+    .h2small {/* Натуральные ингредиенты */
+
+        font-family: 'Roboto Condensed';
+        font-style: normal;
+        font-size: 12px;
+        line-height: 14px;
+        display: flex;
+        align-items: center;
+        text-align: center;
+        text-transform: uppercase;
+        color: #7194A2;
+        width: 60%;
+        height: 50%;
+
+}
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        /* column-gap: 20px; */
+        height: 800px;
+        background-color: #C6D4DD;
+        flex-direction: column;
+        vertical-align: middle;
+        max-width: 1440px;
+        width: 100%;
+        margin: auto;
+        background-image: url('image/Group\ 1.png');
+        background-repeat: no-repeat;
+        padding-bottom: 30px;
+       
+    
+    }
+
+       .header23 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        /* column-gap: 20px; */
+        height: 800px;
+        background-color: #C6D4DD;
+        flex-direction: column;
+        vertical-align: middle;
+        max-width: 1440px;
+        width: 100%;
+        margin: auto;
+        padding-bottom: 30px;
+    
+    }
+    
+    .uls {
+        display: flex;
+        grid-template-columns: repeat(4, 1fr);
+        justify-content: space-between;
+        width: 600px;
+        margin-top: 55px;
+    }
+
+    .uls3 {
+        display: flex;
+        grid-template-columns: repeat(4, 1fr);
+        justify-content: space-between;
+        width: 600px;
+    }
+    
+    .uls2 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        background-color: rgb(255, 255, 255);
+        width: 1440px;
+        height: 50px;
+        padding-top: 7px;
+    }
+    .lis {
+        display: flex;
+        align-items: center;
+    }
+
+    .lis2 {
+        
+        justify-content: center;
+        align-items: center;
+        margin-right: 100px;
+    }
+    .lis2 :last-of-type {margin-right: 0px;}
+
+    .badge-5 {
+        position: absolute;
+        right: 270px;
+        top: 50%;
+        transform: translateY(100%);
+        display: inline-block;
+    }
+
+    .column {
+        background: #FFFFFF;
+        border-radius: 20px;
+        align-items: center;
+        justify-content: space-between;
+        width: 300px;
+        height: 420px;
+        text-align: center;
+        margin-bottom: 10px;
+        background-image: url('image/Hops\ \(2\).png');
+        background-repeat: no-repeat;
+
+    }
+
+    .img-icon {
+        margin-top: -100px;
+    }
+    .img-to {
+       padding-left: 110px;
+    }
+
+    
+    .divchik {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        grid-template-columns: repeat(2, 1fr);
+        text-align: center;
+        margin: 30px 0;
+        gap: 50px;
+        height: 530px;
+
+    }
+
+
+    .textname {
+        /* Heineken */
+
+        font-family: 'Roboto Condensed';
+        font-style: normal;
+        font-size: 32px;
+        line-height: 30px;
+        align-items: center;
+        text-align: center;
+        text-transform: uppercase;
+        /* Blue */
+        color: #052F6B;
+
+
+    }
+
+    /* Все тот же вкус, только без алкоголя */
+
+    .textnamem {
+        
+        font-family: 'Roboto Condensed';
+        font-style: normal;
+        font-size: 16px;
+        line-height: 19px;
+        text-align: center;
+        /* Blue */
+        color: #052F6B;
+        align-items: center;
+        
+
+    }
+
+
+    .header3 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        column-gap: 20px;
+        width: 1440px;
+        height: 800px;
+        background-color: #FFFFFF;
+        flex-direction: column;
+        max-width: 1440px;
+        width: 100%;
+        margin: auto;
+        padding-bottom: 30px;
+    
+    }
+
+    footer {
+
+        width: 1440px;
+        height: 100px;
+        background: #052F6B;
+        align-items: center;
+        justify-content: space-between;
+        text-align: center;
+        vertical-align: middle;
+        max-width: 1440px;
+        width: 100%;
+        margin: auto;
+        padding-top: 30px;
+    }
+
+    .img-inner {
+        display: inline-block;
+    
+        
+    }
